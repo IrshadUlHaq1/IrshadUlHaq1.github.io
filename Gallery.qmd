@@ -42,9 +42,7 @@ lightbox: true
 ![](media/21.jpeg){.lightbox group="fungi"}
 ![](media/22.jpeg){.lightbox group="fungi"}
 ![](media/23.jpeg){.lightbox group="fungi"}
-![](media/24.jpeg){.lightbox group="fungi"}
-![](media/25.jpeg){.lightbox group="fungi"}
-![](media/26.jpeg){.lightbox group="fungi"}
+![](media/24.jpg){.lightbox group="fungi"}
 ![](media/27.jpeg){.lightbox group="fungi"}
 ![](media/28.jpeg){.lightbox group="fungi"}
 ![](media/29.jpeg){.lightbox group="fungi"}
