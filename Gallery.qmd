@@ -28,4 +28,25 @@ lightbox: true
 
 ![](media/2.jpg){.lightbox group="fungi"}
 
+![](media/13.jpeg){.lightbox group="fungi"}
+![](media/14.jpeg){.lightbox group="fungi"}
+
+
+![](media/15.jpeg){.lightbox group="fungi"}
+![](media/16.jpeg){.lightbox group="fungi"}
+![](media/17.jpeg){.lightbox group="fungi"}
+
+![](media/18.jpeg){.lightbox group="fungi"}
+![](media/19.jpeg){.lightbox group="fungi"}
+![](media/20.jpeg){.lightbox group="fungi"}
+![](media/21.jpeg){.lightbox group="fungi"}
+![](media/22.jpeg){.lightbox group="fungi"}
+![](media/23.jpeg){.lightbox group="fungi"}
+![](media/24.jpeg){.lightbox group="fungi"}
+![](media/25.jpeg){.lightbox group="fungi"}
+![](media/26.jpeg){.lightbox group="fungi"}
+![](media/27.jpeg){.lightbox group="fungi"}
+![](media/28.jpeg){.lightbox group="fungi"}
+![](media/29.jpeg){.lightbox group="fungi"}
+
 :::
